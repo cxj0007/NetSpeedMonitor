@@ -1,0 +1,18 @@
+[package]
+name = "netspeed-monitor"
+version = "1.1.0"
+edition = "2021"
+description = "Windows 11 任务栏网速监测小工具"
+
+[[bin]]
+name = "NetSpeedMonitor"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
